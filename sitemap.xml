@@ -1,0 +1,33 @@
+<?xml ?>
+<urlset>
+    <url>
+        <loc>
+            http://localhost:8000/strawberry-shortcake/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/tiramisu/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/sample-page/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/category/uncategorized/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/author/evelynchan180/
+        </loc>
+    </url>
+</urlset>

@@ -1,0 +1,2 @@
+[20-Mar-2026 15:31:52 UTC] PHP Warning:  Undefined array key "host" in /workspaces/UX221_Lab-6/.wordpress/wp-includes/pluggable.php on line 1721
+[20-Mar-2026 15:50:06 UTC] PHP Warning:  Undefined variable $parent_theme_name in /workspaces/UX221_Lab-6/.wordpress/wp-content/mu-plugins/one-click-child-theme/templates/create_child_form.php on line 18
