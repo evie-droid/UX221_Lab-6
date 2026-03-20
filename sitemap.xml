@@ -12,12 +12,17 @@
     </url>
     <url>
         <loc>
+            http://localhost:8000/cheesecake/
+        </loc>
+    </url>
+    <url>
+        <loc>
             http://localhost:8000/
         </loc>
     </url>
     <url>
         <loc>
-            http://localhost:8000/sample-page/
+            http://localhost:8000/cakes/
         </loc>
     </url>
     <url>
@@ -28,6 +33,11 @@
     <url>
         <loc>
             http://localhost:8000/author/evelynchan180/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/author/evierocks/
         </loc>
     </url>
 </urlset>
